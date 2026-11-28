@@ -447,7 +447,21 @@
         <span class="text-xs font-mono text-outline tracking-widest uppercase block mb-4" data-i18n="about.certs">CERTIFICATIONS</span>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 
-          <!-- Cert 0: Cisco Prompt Like an Engineer -->
+          <!-- Cert 0: EF SET English Certificate (B2) -->
+          <div onclick="openCert('efset_certificate.png')" class="cursor-pointer group p-5 rounded-xl bg-surface-container-low/80 border border-white/5 hover:border-primary/40 hover:bg-surface-container transition-all shadow-md hover:-translate-y-0.5 flex items-start justify-between">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-2xl shrink-0">🌐</div>
+              <div>
+                <h3 class="text-base font-semibold text-on-surface group-hover:text-primary transition-colors">EF SET English Certificate (B2)</h3>
+                <p class="text-sm text-on-surface-variant mt-0.5"><span data-i18n="cert.efset.date">EF Education First · Nov 2026 · Score 51/100 (B2)</span></p>
+              </div>
+            </div>
+            <button class="text-xs font-mono text-primary hover:text-primary-fixed inline-flex items-center gap-1 shrink-0 pt-1" type="button">
+              <span data-i18n="cert.view">View Certificate ↗</span>
+            </button>
+          </div>
+
+          <!-- Cert 1: Cisco Prompt Like an Engineer -->
           <div onclick="openCert('cisco_prompt_engineer.png')" class="cursor-pointer group p-5 rounded-xl bg-surface-container-low/80 border border-white/5 hover:border-primary/40 hover:bg-surface-container transition-all shadow-md hover:-translate-y-0.5 flex items-start justify-between">
             <div class="flex items-start gap-4">
               <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-2xl shrink-0">🤖</div>
@@ -650,7 +664,7 @@
           <div class="px-4 py-2 rounded-xl bg-surface-container border border-white/5 flex items-center gap-2">
             <span>🇬🇧</span>
             <span class="text-sm font-medium text-on-surface" data-i18n="skills.english">English</span>
-            <span class="text-xs text-secondary font-mono" data-i18n="skills.good">(Good Level)</span>
+            <span class="text-xs text-secondary font-mono" data-i18n="skills.good">(B2 – Upper Intermediate)</span>
           </div>
         </div>
       </div>
@@ -1495,6 +1509,7 @@
         "about.stat1": "Projects Shipped", "about.stat2": "Languages Spoken",
         "about.certs": "CERTIFICATIONS",
         "cert.view": "View Certificate ↗",
+        "cert.efset.date": "EF Education First · Nov 2026 · Score 51/100 (B2)",
         "cert.prompt.date": "Cisco Networking Academy · Oct 2026",
         "cert.hplife.date": "HP LIFE · April 2026",
         "cert.math.date": "365 Data Science · Dec 2024",
@@ -1505,7 +1520,7 @@
         "skills.spoken": "Spoken Languages",
         "skills.arabic": "Arabic", "skills.native": "(Native)",
         "skills.french": "French", "skills.intermediate": "(Intermediate)",
-        "skills.english": "English", "skills.good": "(Good Level)",
+        "skills.english": "English", "skills.good": "(B2 – Upper Intermediate)",
         "exp.tag": "EXPERIENCE",
         "exp.title": 'Work <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Experience</span>',
         "exp.internship": "Internship",
@@ -1613,6 +1628,7 @@
         "about.stat1": "Projets réalisés", "about.stat2": "Langues parlées",
         "about.certs": "CERTIFICATIONS",
         "cert.view": "Voir le Certificat ↗",
+        "cert.efset.date": "EF Education First · Nov. 2026 · Score 51/100 (B2)",
         "cert.prompt.date": "Cisco Networking Academy · Oct 2026",
         "cert.hplife.date": "HP LIFE · Avril 2026",
         "cert.math.date": "365 Data Science · Déc 2024",
@@ -1623,7 +1639,7 @@
         "skills.spoken": "Langues parlées",
         "skills.arabic": "Arabe", "skills.native": "(Langue maternelle)",
         "skills.french": "Français", "skills.intermediate": "(Intermédiaire)",
-        "skills.english": "Anglais", "skills.good": "(Bon niveau)",
+        "skills.english": "Anglais", "skills.good": "(B2 – Intermédiaire supérieur)",
         "exp.tag": "EXPÉRIENCE",
         "exp.title": 'Expérience <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Professionnelle</span>',
         "exp.internship": "Stage",
