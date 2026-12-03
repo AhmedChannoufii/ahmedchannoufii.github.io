@@ -581,6 +581,7 @@
             <div class="flex flex-wrap gap-2">
               <span class="px-3 py-1 rounded-lg bg-surface-container font-mono text-xs text-on-surface">FastAPI</span>
               <span class="px-3 py-1 rounded-lg bg-surface-container font-mono text-xs text-on-surface">Flask</span>
+              <span class="px-3 py-1 rounded-lg bg-surface-container font-mono text-xs text-primary font-semibold">Streamlit</span>
               <span class="px-3 py-1 rounded-lg bg-surface-container font-mono text-xs text-on-surface">ASP.NET MVC</span>
               <span class="px-3 py-1 rounded-lg bg-surface-container font-mono text-xs text-on-surface">REST APIs</span>
               <span class="px-3 py-1 rounded-lg bg-surface-container font-mono text-xs text-on-surface">Chart.js</span>
@@ -1029,7 +1030,184 @@
           </div>
         </div>
 
-        <!-- FEATURED PROJECT 2: Industrial Quality Test Management (Asteelflash) -->
+        <!-- FEATURED PROJECT 2: Breast Cancer Clinical Decision-Support System (ML) -->
+        <div class="p-8 rounded-3xl bg-surface-container-low/90 border border-white/5 backdrop-blur-xl shadow-2xl relative overflow-hidden">
+          <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+            <div class="space-y-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                <span class="w-2 h-2 rounded-full bg-primary"></span>
+                <span data-i18n="proj.badge.bc">Data Science &amp; ML · Personal Project</span>
+              </div>
+              <h3 class="text-2xl font-bold text-on-surface" data-i18n="proj.bc.title">Breast Cancer Clinical Decision-Support System (ML)</h3>
+            </div>
+            <div class="flex items-center gap-3">
+              <a href="https://breast-cancer-ml-ipwptpxydd62rzmv2t7fy8.streamlit.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 h-10 rounded-xl bg-primary/15 border border-primary/30 text-primary text-xs font-semibold hover:bg-primary/25 transition-colors shadow-sm" aria-label="Live Streamlit App">
+                <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+                <span data-i18n="proj.live_app">Live App</span>
+              </a>
+              <a href="https://github.com/AhmedChannoufii/Breast-Cancer-ML" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl bg-surface-container border border-white/5 flex items-center justify-center text-on-surface hover:text-primary transition-colors shadow-sm" aria-label="GitHub Repository">
+                <span class="material-symbols-outlined text-[20px]">code</span>
+              </a>
+            </div>
+          </div>
+
+          <p class="text-base text-on-surface-variant max-w-4xl mb-6 leading-relaxed" data-i18n-html="proj.bc.desc">
+            End-to-end Machine Learning &amp; clinical decision-support project built on the <strong>UCI Breast Cancer Wisconsin (Original)</strong> dataset. Preprocessed raw records using <strong>Linux Bash CLI</strong> pipelines (deduplication, missing value audit, median imputation), conducted exploratory <strong>PCA</strong> (manual NumPy vs. Scikit-learn), benchmarked <strong>5 classifiers</strong> with 5-fold cross-validation, and deployed the selected <strong>Logistic Regression</strong> model (<strong>97.12% accuracy</strong>, <strong>97.92% malignant recall</strong>) in a multilingual (<strong>EN / FR / AR</strong>) <strong>Streamlit</strong> web app with SHA-256 artifact verification and 1-page A4 PDF clinical report export.
+          </p>
+
+          <!-- Tech Badges -->
+          <div class="flex flex-wrap gap-2 mb-8">
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-on-surface">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-primary font-semibold">Scikit-learn</span>
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-secondary font-semibold">Streamlit</span>
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-on-surface">Pandas</span>
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-on-surface">NumPy</span>
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-on-surface">PCA</span>
+            <span class="px-2.5 py-1 rounded-md bg-surface-container border border-white/5 font-mono text-xs text-on-surface">Bash / Linux</span>
+          </div>
+
+          <!-- 3 Expandable Accordions for Breast Cancer ML -->
+          <div class="space-y-3">
+
+            <!-- Accordion 1: Dataset & Preprocessing -->
+            <div class="rounded-xl bg-surface-container border border-white/5 overflow-hidden shadow-sm">
+              <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left text-base text-on-surface font-semibold hover:bg-surface-container-high transition-colors">
+                <span class="flex items-center gap-2">
+                  <span data-i18n="proj.bc.acc1.title">📊 Dataset Cleaning (Linux CLI) &amp; Class Distribution</span>
+                </span>
+                <span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+              </button>
+              <div class="accordion-content hidden px-5 pb-5 pt-2 space-y-4">
+                <p class="text-sm text-on-surface-variant" data-i18n="proj.bc.dist.intro">Cleaned dataset summary across 691 validated cytological observations (0 missing values):</p>
+                <div class="space-y-3">
+                  <div>
+                    <div class="flex justify-between text-xs mb-1 text-on-surface font-mono">
+                      <span data-i18n="proj.bc.benign">🟢 Benign (Class 0)</span>
+                      <span class="text-primary font-semibold">65.6% (453 records)</span>
+                    </div>
+                    <div class="w-full h-3 bg-surface-container-lowest rounded-full overflow-hidden">
+                      <div class="h-full bg-primary rounded-full" style="width: 65.6%;"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-xs mb-1 text-on-surface font-mono">
+                      <span data-i18n="proj.bc.malignant">🔴 Malignant (Class 1)</span>
+                      <span class="text-error font-semibold">34.4% (238 records)</span>
+                    </div>
+                    <div class="w-full h-3 bg-surface-container-lowest rounded-full overflow-hidden">
+                      <div class="h-full bg-error rounded-full" style="width: 34.4%;"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-3.5 rounded-lg bg-surface-container-low border border-white/5 text-sm text-on-surface-variant flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-primary text-[20px] shrink-0">info</span>
+                  <span data-i18n-html="proj.bc.pca.note">Audited and cleaned in <strong>Bash (Linux CLI)</strong>, followed by <strong>Principal Component Analysis (PCA)</strong> comparing a custom NumPy eigendecomposition against Scikit-learn's implementation.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accordion 2: 5-Model CV & Test Metrics -->
+            <div class="rounded-xl bg-surface-container border border-white/5 overflow-hidden shadow-sm">
+              <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left text-base text-on-surface font-semibold hover:bg-surface-container-high transition-colors">
+                <span class="flex items-center gap-2">
+                  <span data-i18n="proj.bc.acc2.title">🧪 5-Model Cross-Validation &amp; Clinical Test Metrics</span>
+                </span>
+                <span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+              </button>
+              <div class="accordion-content hidden px-5 pb-5 pt-2 space-y-4 overflow-x-auto">
+                <table class="w-full text-left text-xs font-mono">
+                  <thead>
+                    <tr class="bg-surface-container-high text-on-surface-variant">
+                      <th class="py-2.5 px-3 rounded-l-md" data-i18n="proj.table.model">Model</th>
+                      <th class="py-2.5 px-3" data-i18n="proj.bc.table.traincv">Train CV (5-Fold)</th>
+                      <th class="py-2.5 px-3" data-i18n="proj.bc.table.testcv">Test CV (5-Fold)</th>
+                      <th class="py-2.5 px-3 rounded-r-md" data-i18n="proj.table.overfitting">Overfitting Risk</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-surface-container-high">
+                    <tr class="bg-primary/10 text-on-surface font-semibold">
+                      <td class="py-2.5 px-3 text-primary"><span data-i18n="proj.bc.logreg.sel">★ Logistic Regression (Selected)</span></td>
+                      <td class="py-2.5 px-3">96.89%</td>
+                      <td class="py-2.5 px-3">96.39%</td>
+                      <td class="py-2.5 px-3 text-primary" data-i18n="proj.bc.logreg.gap">Minimal (0.50% gap)</td>
+                    </tr>
+                    <tr class="text-on-surface-variant">
+                      <td class="py-2.5 px-3">Random Forest (d=4)</td>
+                      <td class="py-2.5 px-3">97.87%</td>
+                      <td class="py-2.5 px-3">96.68%</td>
+                      <td class="py-2.5 px-3 text-primary" data-i18n="proj.risk.low">Low</td>
+                    </tr>
+                    <tr class="text-on-surface-variant">
+                      <td class="py-2.5 px-3">SVM (RBF)</td>
+                      <td class="py-2.5 px-3">97.54%</td>
+                      <td class="py-2.5 px-3">96.53%</td>
+                      <td class="py-2.5 px-3 text-primary" data-i18n="proj.risk.low">Low</td>
+                    </tr>
+                    <tr class="text-on-surface-variant">
+                      <td class="py-2.5 px-3">KNN (k=5)</td>
+                      <td class="py-2.5 px-3">97.50%</td>
+                      <td class="py-2.5 px-3">96.39%</td>
+                      <td class="py-2.5 px-3 text-primary" data-i18n="proj.risk.low">Low</td>
+                    </tr>
+                    <tr class="text-on-surface-variant">
+                      <td class="py-2.5 px-3">Decision Tree (d=4)</td>
+                      <td class="py-2.5 px-3">97.61%</td>
+                      <td class="py-2.5 px-3">94.07%</td>
+                      <td class="py-2.5 px-3 text-tertiary" data-i18n="proj.risk.mod">Moderate</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center font-mono pt-1">
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <div class="text-2xl font-bold text-primary">97.12%</div>
+                    <div class="text-xs text-on-surface-variant uppercase mt-1" data-i18n="proj.metric.accuracy">Accuracy</div>
+                  </div>
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <div class="text-2xl font-bold text-secondary">97.92%</div>
+                    <div class="text-xs text-on-surface-variant uppercase mt-1" data-i18n="proj.bc.metric.recall">Malignant Recall</div>
+                  </div>
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <div class="text-2xl font-bold text-on-surface">94.0%</div>
+                    <div class="text-xs text-on-surface-variant uppercase mt-1" data-i18n="proj.metric.precision">Precision</div>
+                  </div>
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <div class="text-2xl font-bold text-tertiary">95.92%</div>
+                    <div class="text-xs text-on-surface-variant uppercase mt-1" data-i18n="proj.metric.f1">F1-Score</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accordion 3: Streamlit Clinical App -->
+            <div class="rounded-xl bg-surface-container border border-white/5 overflow-hidden shadow-sm">
+              <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left text-base text-on-surface font-semibold hover:bg-surface-container-high transition-colors">
+                <span class="flex items-center gap-2">
+                  <span data-i18n="proj.bc.acc3.title">🩺 Multilingual Streamlit App &amp; Clinical Safety Features</span>
+                </span>
+                <span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+              </button>
+              <div class="accordion-content hidden px-5 pb-5 pt-2">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <h4 class="text-sm font-bold text-primary mb-1" data-i18n="proj.bc.s1.title">Multilingual EN / FR / AR</h4>
+                    <p class="text-xs text-on-surface-variant" data-i18n="proj.bc.s1.desc">Full interface translation with RTL/LTR support and 1-page A4 clinical PDF report export.</p>
+                  </div>
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <h4 class="text-sm font-bold text-secondary mb-1" data-i18n="proj.bc.s2.title">SHA-256 Model Verification</h4>
+                    <p class="text-xs text-on-surface-variant" data-i18n="proj.bc.s2.desc">Automatic checksum verification of scaler and model artifacts prior to real-time inference.</p>
+                  </div>
+                  <div class="p-4 rounded-xl bg-surface-container-low border border-white/5">
+                    <h4 class="text-sm font-bold text-tertiary mb-1" data-i18n="proj.bc.s3.title">Human-in-the-Loop UI</h4>
+                    <p class="text-xs text-on-surface-variant" data-i18n="proj.bc.s3.desc">9 cytological sliders (1–10), malignancy probability gauge, and key contributing factor breakdown.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- FEATURED PROJECT 3: Industrial Quality Test Management (Asteelflash) -->
         <div class="p-8 rounded-3xl bg-surface-container-low/90 border border-white/5 backdrop-blur-xl shadow-2xl relative overflow-hidden">
           <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
             <div class="space-y-2">
@@ -1553,6 +1731,28 @@
         "proj.tag": "PORTFOLIO",
         "proj.title": 'Featured <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Projects</span>',
         "proj.badge.pfe": "PFE · Internship @ Tunisie Telecom",
+        "proj.badge.bc": "Data Science & ML · Personal Project",
+        "proj.live_app": "Live App",
+        "proj.bc.title": "Breast Cancer Clinical Decision-Support System (ML)",
+        "proj.bc.desc": "End-to-end Machine Learning & clinical decision-support project built on the <strong>UCI Breast Cancer Wisconsin (Original)</strong> dataset. Preprocessed raw records using <strong>Linux Bash CLI</strong> pipelines (deduplication, missing value audit, median imputation), conducted exploratory <strong>PCA</strong> (manual NumPy vs. Scikit-learn), benchmarked <strong>5 classifiers</strong> with 5-fold cross-validation, and deployed the selected <strong>Logistic Regression</strong> model (<strong>97.12% accuracy</strong>, <strong>97.92% malignant recall</strong>) in a multilingual (<strong>EN / FR / AR</strong>) <strong>Streamlit</strong> web app with SHA-256 artifact verification and 1-page A4 PDF clinical report export.",
+        "proj.bc.acc1.title": "📊 Dataset Cleaning (Linux CLI) & Class Distribution",
+        "proj.bc.dist.intro": "Cleaned dataset summary across 691 validated cytological observations (0 missing values):",
+        "proj.bc.benign": "🟢 Benign (Class 0)",
+        "proj.bc.malignant": "🔴 Malignant (Class 1)",
+        "proj.bc.pca.note": "Audited and cleaned in <strong>Bash (Linux CLI)</strong>, followed by <strong>Principal Component Analysis (PCA)</strong> comparing a custom NumPy eigendecomposition against Scikit-learn's implementation.",
+        "proj.bc.acc2.title": "🧪 5-Model Cross-Validation & Clinical Test Metrics",
+        "proj.bc.table.traincv": "Train CV (5-Fold)",
+        "proj.bc.table.testcv": "Test CV (5-Fold)",
+        "proj.bc.logreg.sel": "★ Logistic Regression (Selected)",
+        "proj.bc.logreg.gap": "Minimal (0.50% gap)",
+        "proj.bc.metric.recall": "Malignant Recall",
+        "proj.bc.acc3.title": "🩺 Multilingual Streamlit App & Clinical Safety Features",
+        "proj.bc.s1.title": "Multilingual EN / FR / AR",
+        "proj.bc.s1.desc": "Full interface translation with RTL/LTR support and 1-page A4 clinical PDF report export.",
+        "proj.bc.s2.title": "SHA-256 Model Verification",
+        "proj.bc.s2.desc": "Automatic checksum verification of scaler and model artifacts prior to real-time inference.",
+        "proj.bc.s3.title": "Human-in-the-Loop UI",
+        "proj.bc.s3.desc": "9 cytological sliders (1–10), malignancy probability gauge, and key contributing factor breakdown.",
         "proj.badge.pfa": "PFA · Internship @ Asteelflash",
         "proj.badge.magasin": "Full-Stack · Personal Project",
         "proj.badge.biblivre": "Backend · Academic Project",
@@ -1672,6 +1872,28 @@
         "proj.tag": "PORTFOLIO",
         "proj.title": 'Projets <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Phares</span>',
         "proj.badge.pfe": "PFE · Stage @ Tunisie Telecom",
+        "proj.badge.bc": "Data Science & ML · Projet Personnel",
+        "proj.live_app": "Démo Live",
+        "proj.bc.title": "Système d'Aide à la Décision Clinique — Cancer du Sein (ML)",
+        "proj.bc.desc": "Projet de bout en bout en Machine Learning et aide à la décision clinique basé sur le dataset <strong>UCI Breast Cancer Wisconsin (Original)</strong>. Nettoyage des données brutes via des pipelines <strong>Linux Bash CLI</strong> (déduplication, audit des valeurs manquantes, imputation par médiane), analyse exploratoire par <strong>ACP (PCA)</strong> (NumPy manuel vs Scikit-learn), comparaison de <strong>5 classifieurs</strong> par validation croisée 5-fold et déploiement de la <strong>Régression Logistique</strong> sélectionnée (<strong>97,12 % d'exactitude</strong>, <strong>97,92 % de rappel malin</strong>) dans une application web <strong>Streamlit</strong> multilingue (<strong>EN / FR / AR</strong>) avec vérification d'intégrité SHA-256 et export PDF A4.",
+        "proj.bc.acc1.title": "📊 Nettoyage des Données (Linux CLI) & Distribution des Classes",
+        "proj.bc.dist.intro": "Résumé du dataset nettoyé sur 691 observations cytologiques validées (0 valeur manquante) :",
+        "proj.bc.benign": "🟢 Bénin (Classe 0)",
+        "proj.bc.malignant": "🔴 Malin (Classe 1)",
+        "proj.bc.pca.note": "Audité et nettoyé en <strong>Bash (Linux CLI)</strong>, suivi d'une <strong>Analyse en Composantes Principales (ACP)</strong> comparant une décomposition propre NumPy à Scikit-learn.",
+        "proj.bc.acc2.title": "🧪 Validation Croisée (5 Modèles) & Métriques Cliniques",
+        "proj.bc.table.traincv": "CV Train (5-Fold)",
+        "proj.bc.table.testcv": "CV Test (5-Fold)",
+        "proj.bc.logreg.sel": "★ Régression Logistique (Sélectionnée)",
+        "proj.bc.logreg.gap": "Minimal (écart de 0.50%)",
+        "proj.bc.metric.recall": "Rappel (Malin)",
+        "proj.bc.acc3.title": "🩺 Application Streamlit Multilingue & Fiabilité Clinique",
+        "proj.bc.s1.title": "Multilingue EN / FR / AR",
+        "proj.bc.s1.desc": "Traduction complète avec support RTL/LTR et export de rapport clinique PDF A4 sur 1 page.",
+        "proj.bc.s2.title": "Vérification SHA-256",
+        "proj.bc.s2.desc": "Contrôle d'intégrité automatique du scaler et du modèle avant chaque inférence en temps réel.",
+        "proj.bc.s3.title": "Interface Human-in-the-Loop",
+        "proj.bc.s3.desc": "9 critères cytologiques (1–10), jauge de probabilité de malignité et analyse des facteurs contributifs.",
         "proj.badge.pfa": "PFA · Stage @ Asteelflash",
         "proj.badge.magasin": "Full-Stack · Projet Personnel",
         "proj.badge.biblivre": "Backend · Academic Project",
